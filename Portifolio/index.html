@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfólio - Fliperama 8-bit</title>
+<link href="https://fonts.cdnfonts.com/css/press-start-2p" rel="stylesheet">
+<style>
+  body {
+    margin: 0;
+    background-color: #0b0646;
+    color: #c7f1e1;
+    font-family: 'Press Start 2P', monospace;
+    text-align: center;
+    cursor: url('cursor-pixel.png'), auto;
+  }
+
+
+  header {
+    background: linear-gradient(90deg, #4a004d, #ff77ab);
+    padding: 20px;
+    color: black;
+    box-shadow: 0 4px 0 #000;
+  }
+
+  header h1 {
+    font-size: 18px;
+    text-shadow: 2px 2px #000;
+  }
+
+  nav a {
+    color: #000;
+    background-color: #ffcc00;
+    margin: 10px;
+    padding: 10px 15px;
+    display: inline-block;
+    text-decoration: none;
+    border: 3px solid #000;
+    box-shadow: 3px 3px 0 #000;
+    transition: 0.2s;
+  }
+
+  nav a:hover {
+    transform: translateY(2px);
+    box-shadow: 1px 1px 0 #000;
+  }
+
+  section {
+    padding: 40px 20px;
+  }
+
+  .apresentacao img {
+    width: 120px;
+    height: 120px;
+    image-rendering: pixelated;
+    border: 4px solid #f8faf9;
+    margin-bottom: 20px;
+  }
+
+  .projetos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+  }
+
+  .projeto {
+    background-color: #111;
+    border: 3px solid #00ff99;
+    box-shadow: 3px 3px 0 #00ff99;
+    padding: 15px;
+    width: 250px;
+    transition: 0.3s;
+  }
+
+  .projeto:hover {
+    transform: scale(1.05);
+    background-color: rgb(192, 240, 21);
+    color: #000;
+  }
+
+  .contato a {
+    display: inline-block;
+    margin: 10px;
+    padding: 10px 15px;
+    background-color: #ff004d;
+    color: #fff;
+    text-decoration: none;
+    border: 3px solid #000;
+    box-shadow: 3px 3px 0 #000;
+  }
+
+  footer {
+    background-color: #111;
+    color: #00ff99;
+    padding: 20px;
+    font-size: 10px;
+    text-shadow: 1px 1px #000;
+  }
+
+  @media (max-width: 600px) {
+    nav a {
+      display: block;
+      margin: 8px auto;
+      width: 70%;
+    }
+    .projetos {
+      flex-direction: column;
+      align-items: center;
+    }
+  }
+</style>
+</head>
+<body>
+
+  <header>
+    <h1>👾 Portfólio do Dev</h1>
+    <nav>
+      <a href="#apresentacao">Sobre</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <section id="apresentacao" class="apresentacao">
+    <img src="imag1.png" alt="Avatar 8-bit">
+    <h2>Olá, eu sou o Bruno 👨‍💻</h2>
+    <p>Sobre Mim
+
+Sou um aspirante a desenvolvedor de software dedicado e resiliente, com uma paixão por aprender e criar soluções tecnológicas inovadoras. Minha abordagem calma e focada me permite enfrentar desafios técnicos com confiança e perseverança, sempre buscando a melhor solução possível.<br>
+<p></p><br><br><br><br><br>
+💻 Formação e Conhecimentos<br><hr>
+
+Estou concluindo meus estudos em Analise e Desenvolvimento de Sistemas na UniCesumar. Durante meus estudos, adquiri uma base sólida em várias linguagens de programação e tecnologias, incluindo [HTML e CSS, Java Script,Gulp, Webpack, jQuery, Bootstrap, React , Angular, Vue JS, ExpressJS, MySQL, MongoDB e Electron. Também participei de projetos acadêmicos e pessoais que me permitiram aplicar meus conhecimentos em cenários práticos.
+<p></p><br><br><br><br><br>
+💡 Habilidades e Competências
+<hr>
+
+Resiliência: Capacidade de enfrentar e superar desafios técnicos e de aprendizagem de forma eficaz.
+Calma Sob Pressão: Manter a serenidade e a concentração em situações desafiadoras.
+Aprendizagem Contínua: Compromisso com a melhoria contínua e a aquisição de novos conhecimentos e habilidades.
+Desenvolvimento Colaborativo: Experiência em trabalhar em projetos em equipe, comunicando-se de forma clara e colaborativa.
+Orientação a Detalhes: Foco na qualidade do código e na entrega de soluções robustas e eficientes.
+<p></p><br><br><br><br><br>
+🔍 Objetivo Profissional<hr>
+
+Estou em busca de minha primeira oportunidade profissional na área de programação, onde possa aplicar meus conhecimentos e habilidades, contribuir com projetos desafiadores e continuar a crescer como desenvolvedor. Meu objetivo é fazer parte de uma equipe que valorize a inovação, a qualidade e a melhoria contínua.
+
+Estou sempre aberto a novas conexões e oportunidades para colaborar e aprender. Vamos nos conectar e explorar como podemos transformar juntos o mundo da tecnologia!<br><br><br><br><br>
+<p></p>
+       Este é o meu portfólio em estilo fliperama — pressione Start!</p>
+  </section>
+
+  <section id="projetos">
+    <h2>💾 Meus Projetos</h2>
+    <div class="projetos">
+      <div class="projeto">
+        <h3>Jogo Retro.js</h3>
+        <p>Um game 2D feito em JavaScript com visual 8-bit.</p>
+      </div>
+      <div class="projeto">
+        <h3>API PixelData</h3>
+        <p>API REST em Python para dados em formato retrô.</p>
+      </div>
+      <div class="projeto">
+        <h3>Site Arcade</h3>
+        <p>Landing page com estética fliperama, feita com HTML e CSS puros.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato" class="contato">
+    <h2>📟 Contato</h2>
+    <a href="carneirobruno163@gmail.com">E-mail</a>
+    <a href="https://github.com/seuusuario" target="_blank">GitHub</a>
+    <a href="https://linkedin.com/in/seuusuario" target="_blank">LinkedIn</a>
+  </section>
+
+  <footer>
+    <p>© 2025 - Press Start to Continue...</p>
+  </footer>
+
+</body>
+</html>
